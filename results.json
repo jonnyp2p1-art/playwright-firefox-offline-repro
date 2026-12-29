@@ -1,0 +1,278 @@
+{
+  "driver": "25ccfd330316c795011c727fbdf4b1ebef6d63eb1f2fa02759c7e45eff94f873",
+  "timeoutMs": 5000,
+  "platform": "nt",
+  "cases": [
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 29.31
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 350.23
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 19.84
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "fallback",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 17.73
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "fallback",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 17.83
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "fallback",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 13.62
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "two_handlers",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 13.32
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "two_handlers",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 14.62
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "two_handlers",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 17.29
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "page_and_context",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 12.24
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "page_and_context",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 11.21
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "page_and_context",
+      "additionalIntercepts": 1,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "HOLD",
+      "elapsedMs": 11
+    },
+    {
+      "routed": false,
+      "blocked": false,
+      "serverStopped": false,
+      "intercepted": 0,
+      "external": [],
+      "events": [],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": "activated",
+      "cached": true,
+      "http": 200,
+      "serviceWorker": true,
+      "content": "synthetic fixture",
+      "result": "PASS",
+      "elapsedMs": 96.36
+    },
+    {
+      "routed": true,
+      "blocked": false,
+      "serverStopped": true,
+      "intercepted": 1,
+      "external": [],
+      "events": [],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": true,
+      "workerState": "activated",
+      "cached": true,
+      "http": 200,
+      "serviceWorker": true,
+      "content": "synthetic fixture",
+      "result": "PASS",
+      "elapsedMs": 66.56
+    },
+    {
+      "routed": true,
+      "blocked": true,
+      "serverStopped": false,
+      "intercepted": 1,
+      "external": [],
+      "events": [
+        "NS_ERROR_OFFLINE"
+      ],
+      "mode": "continue",
+      "additionalIntercepts": 0,
+      "online": false,
+      "workerState": null,
+      "cached": false,
+      "error": "Page.reload: NS_ERROR_OFFLINE\nCall log:\n  - waiting for navigation until \"load\"\n",
+      "result": "EXPECTED_FAILURE",
+      "elapsedMs": 21.42
+    }
+  ],
+  "version": "162.0.1"
+}
